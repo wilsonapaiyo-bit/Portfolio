@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Web & App Developer</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Boxicons for Icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="header">
+        <a href="#home" class="logo">My<span>Portfolio</span></a>
+        
+        <div class="bx bx-menu" id="menu-icon"></div>
+
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#timeline">Journey</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#blog">Blog</a>
+            <a href="#contact">Contact</a>
+            
+            <!-- Theme Toggle -->
+            <button class="theme-btn" id="theme-btn">
+                <i class='bx bx-sun' id="theme-icon"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="home" id="home">
+        <div class="home-content">
+            <h1>Hi, I'm <span class="gradient-text">Apaiyo Wilson</span></h1>
+            <p class="intro">Web & App Developer | Turning ideas into Digital Reality.</p>
+            <p class="description">I specialize in creating interactive, high-performance applications that provide an outstanding user experience. Let's build something amazing together.</p>
+            
+            <div class="btn-box">
+                <a href="assets/cv.pdf" download class="btn">Download CV</a>
+                <a href="#contact" class="btn">Contact Me</a>
+            </div>
+            
+            <div class="social-links">
+                <a href="#"><i class='bx bxl-github'></i></a>
+                <a href="#"><i class='bx bxl-linkedin'></i></a>
+                <a href="#"><i class='bx bxl-twitter'></i></a>
+            </div>
+        </div>
+
+        <div class="home-image">
+            <div class="img-box">
+                <!-- User should replace 'assets/profile.jpg' with their actual image -->
+                <img src="assets/profile.jpg" alt="Profile Image" id="profile-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h2 class="heading">About <span>Me</span></h2>
+        
+        <div class="about-container">
+            <div class="about-content">
+                <h3>A passionate developer dedicated to modern solutions.</h3>
+                <p>Hello! I am an enthusiastic developer who thrives on turning complex problems into simple, beautiful, and intuitive designs. With a strong foundation in modern web and mobile technologies, I am always eager to learn and adapt to new challenges. My goal is to build products that not only work seamlessly but also provide an engaging experience for the user.</p>
+                
+                <div class="education-details">
+                    <div class="ed-item">
+                        <i class='bx bx-book-open'></i>
+                        <div>
+                            <h4>Education Level</h4>
+                            <p>Bachelor's Degree</p>
+                        </div>
+                    </div>
+                    <div class="ed-item">
+                        <i class='bx bx-code-alt'></i>
+                        <div>
+                            <h4>Major</h4>
+                            <p>Computer Science / Software Engineering</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Journey Timeline Section -->
+    <section class="timeline-section" id="timeline">
+        <h2 class="heading">My <span>Journey</span></h2>
+        
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>Frontend Developer</h3>
+                    <p class="timeline-date">2022 - Present</p>
+                    <p>Building high-performance, responsive web applications using modern JavaScript frameworks. Focusing on user experience and interactive UI elements.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>App Developer</h3>
+                    <p class="timeline-date">2020 - 2022</p>
+                    <p>Developed cross-platform mobile applications, ensuring smooth performance and robust functionality on both iOS and Android platforms.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>University Graduate</h3>
+                    <p class="timeline-date">2016 - 2020</p>
+                    <p>Graduated with a focus on Software Engineering, learning core algorithms, data structures, and the software development lifecycle.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <h2 class="heading">My <span>Skills</span></h2>
+        
+        <div class="skills-container">
+            <div class="skill-category">
+                <h3>Frontend</h3>
+                <div class="skill-list">
+                    <div class="skill-tag" data-skill="HTML5">HTML5</div>
+                    <div class="skill-tag" data-skill="CSS3">CSS3</div>
+                    <div class="skill-tag" data-skill="JavaScript">JavaScript</div>
+                    <div class="skill-tag" data-skill="React">React</div>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3>Backend</h3>
+                <div class="skill-list">
+                    <div class="skill-tag" data-skill="Node.js">Node.js</div>
+                    <div class="skill-tag" data-skill="Express">Express</div>
+                    <div class="skill-tag" data-skill="Python">Python</div>
+                    <div class="skill-tag" data-skill="Databases">Databases</div>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3>Tools & App</h3>
+                <div class="skill-list">
+                    <div class="skill-tag" data-skill="Git">Git</div>
+                    <div class="skill-tag" data-skill="Figma">Figma</div>
+                    <div class="skill-tag" data-skill="Flutter">Flutter</div>
+                    <div class="skill-tag" data-skill="React Native">React Native</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <h2 class="heading">Featured <span>Projects</span></h2>
+        
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800" alt="Project 1">
+                </div>
+                <div class="project-info">
+                    <h3>E-Commerce Platform</h3>
+                    <p>A full-featured online store with seamless payment integration, dynamic product filtering, and an intuitive admin dashboard.</p>
+                    <a href="#" class="btn-sm"><i class='bx bx-link-external'></i> Live Preview</a>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="https://images.unsplash.com/photo-1618761714954-0b8cd0026356?auto=format&fit=crop&q=80&w=800" alt="Project 2">
+                </div>
+                <div class="project-info">
+                    <h3>Task Management App</h3>
+                    <p>A beautifully designed mobile app to boost productivity, featuring drag-and-drop task boards, reminders, and team collaboration.</p>
+                    <a href="#" class="btn-sm"><i class='bx bx-link-external'></i> Live Preview</a>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800" alt="Project 3">
+                </div>
+                <div class="project-info">
+                    <h3>Finance Dashboard</h3>
+                    <p>A real-time financial tracking dashboard with dynamic charts, expense categorization, and custom data reporting.</p>
+                    <a href="#" class="btn-sm"><i class='bx bx-link-external'></i> Live Preview</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog" id="blog">
+        <h2 class="heading">Latest <span>Articles</span></h2>
+        
+        <div class="blog-grid">
+            <div class="blog-card" onclick="openBlogModal('blog1')">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&q=80&w=800" alt="Blog 1">
+                <div class="blog-content">
+                    <p class="blog-date">Apr 15, 2026</p>
+                    <h3>The Future of Web Development</h3>
+                    <p>Exploring upcoming trends in frontend architectures and how they will shape the user experiences of tomorrow.</p>
+                    <span class="read-more">Read More <i class='bx bx-right-arrow-alt'></i></span>
+                </div>
+            </div>
+            <div class="blog-card" onclick="openBlogModal('blog2')">
+                <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=80&w=800" alt="Blog 2">
+                <div class="blog-content">
+                    <p class="blog-date">Mar 28, 2026</p>
+                    <h3>Mastering App Animations</h3>
+                    <p>A deep dive into micro-interactions and how adding subtle animations can drastically improve app retention.</p>
+                    <span class="read-more">Read More <i class='bx bx-right-arrow-alt'></i></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Modal -->
+    <div class="modal-overlay" id="blog-modal">
+        <div class="modal-content">
+            <button class="close-modal" id="close-modal"><i class='bx bx-x'></i></button>
+            <div id="modal-body">
+                <!-- Content injected via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2 class="heading">Contact <span>Me</span></h2>
+        
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Get In Touch</h3>
+                <p><i class='bx bx-user'></i> Apaiyo Wilson</p>
+                <p><i class='bx bx-phone'></i> +251939891134</p>
+                <p><i class='bx bx-envelope'></i> wilsonapaiyo@gmail.com</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-text">
+            <p>Copyright &copy; 2026 | Developed with <i class='bx bxs-heart' style="color: #ff3e5e;"></i></p>
+        </div>
+        <div class="footer-iconTop">
+            <a href="#home"><i class='bx bx-up-arrow-alt'></i></a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
